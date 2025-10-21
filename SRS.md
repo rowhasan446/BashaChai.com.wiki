@@ -4,9 +4,7 @@ for
 
 Home rental service "BashaChai"
 
-<p align="center">
-  <img src="images/university-logo.png" alt="University Logo" width="150">
-</p>
+
 
 ## Prepared By:
 
