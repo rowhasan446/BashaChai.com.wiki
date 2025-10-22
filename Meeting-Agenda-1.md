@@ -5,7 +5,7 @@
 
 ## Information Updates/Reminders
 - The next 6-8 weeks, we are going to work on a project.
-- Everyone should be able to use git, GitHub wiki’s, Trello, Slack.
+- Everyone should be able to use git, GitHub wiki’s, Trello.
 
 ## Decisions
 - The Team has decided to work with JavaScript as the primary programming language.
